@@ -1,0 +1,51 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging, coverage, and generated outputs
+build/
+dist/
+*.egg-info/
+.coverage
+.coverage.*
+htmlcov/
+.generated/
+.outputs/
+/generated/
+/outputs/
+
+# Local environment and secret files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+!**/evidence/
+!**/evidence/**
+
+# IDE and editor metadata
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
